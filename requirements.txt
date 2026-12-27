@@ -1,0 +1,6 @@
+streamlit>=1.36
+pandas>=2.0
+numpy>=1.26
+requests>=2.31
+faiss-cpu>=1.8
+sentence-transformers>=2.7
